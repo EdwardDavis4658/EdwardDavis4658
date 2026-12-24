@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey all, I'm EdwardDavis4658
 
-<!--
-**EdwardDavis4658/EdwardDavis4658** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer · Perl
 
-Here are some ideas to get you started:
+### Beyond code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enjoys open source and puzzles
+- Trying to keep the plants alive
+
+### Quick intro
+
+- 🌱 Learning Lithuanian and Hebrew
+- 💬 Ask me about developer tooling
+- 📍 Based in Palo Alto, USA
+- 🔭 Currently building a static site generator
+
+### Curious about
+
+- clean code
+- Linux
+- debugging
+
+### Toolbox
+
+- `C++`
+- `HTML & CSS`
+- `Python & FastAPI`
+- `Go`
+- `Swift`
